@@ -7,7 +7,8 @@ set(CMAKE_CXX_VISIBILITY_PRESET hidden)
 project(ModTemplate VERSION 1.0.0)
 
 add_library(${PROJECT_NAME} SHARED
-    src/main.cpp
+    src/LevelCellBadge.cpp
+    src/LevelPlayGuard.cpp
 )
 
 if (NOT DEFINED ENV{GEODE_SDK})
