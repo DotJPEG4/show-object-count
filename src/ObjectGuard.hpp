@@ -27,7 +27,7 @@ inline void showMeltdownWarning(int objCount) {
         "Running this level will turn your device into an involuntary space heater and summon the fan-noise demon. "
         "Launch blocked to protect your hardware.";
 
-    geode::prelude::FLAlertLayer::create(
+    FLAlertLayer::create(
         "41K+ Object Safety Lock",
         body,
         "Spare My Rig"
