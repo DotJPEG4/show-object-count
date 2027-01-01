@@ -7,8 +7,8 @@
 		"ios": "2.2091"
 	},
 	"version": "v1.0.0",
-	"id": "dotjpeg4.mod-template",
-	"name": "Mod Template",
+	"id": "dotjpeg4.show-obj-count",
+	"name": "Show Object Count",
 	"developer": "DotJPEG4",
 	"description": "Mod desc."
 }
